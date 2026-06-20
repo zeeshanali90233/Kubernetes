@@ -1,0 +1,12 @@
+kubectl patch deployment metrics-server -n kube-system \
+  --type='json' \
+  -p='[
+    {
+      "op": "add",
+      "path": "/spec/template/spec/containers/0/args",
+      "value": [
+        "--kubelet-insecure-tls",
+        "--kubelet-preferred-address-types=InternalIP,ExternalIP,Hostname"
+      ]
+    }
+  ]'

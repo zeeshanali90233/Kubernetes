@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: fastapi-config
+data:
+  ENV: "production"
+  DEBUG: "false"
+  API_URL: "https://api.example.com"
+  LOG_LEVEL: "info"
+  TIMEZONE: "Asia/Karachi"
